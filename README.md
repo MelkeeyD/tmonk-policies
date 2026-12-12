@@ -10,7 +10,8 @@
 
 ## Страницы
 
-- `docs/index.html` — список игр.
+- `docs/index.html` — список игр и приложений.
+- `docs/fartfolio/index.html` — документы Fartfolio: `privacy/`, `terms/`, `child-safety/`, `delete-account/`, `consent-processing/`, `consent-distribution/`. Каждый документ содержит исходные русский и английский тексты с якорями `#russian` и `#english`.
 - `docs/assets/style.css` — общий стиль.
 - `docs/sigma-merge-madness/privacy-policy/index.html` — единая политика на русском и английском, адрес `sigma-merge-madness/privacy-policy/` относительно корня сайта. Оба текста доступны сразу; ссылки `#russian` и `#english` переходят к нужному языку внутри страницы.
 
