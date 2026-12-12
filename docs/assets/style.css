@@ -1,0 +1,22 @@
+:root { color-scheme: light; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #202c3b; background: #f3f6fa; line-height: 1.7; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+header, main, footer { max-width: 78ch; margin-inline: auto; padding: 1.5rem; }
+header { border-bottom: 1px solid #ccd6e2; }
+main { background: #fff; padding-block: 2rem; }
+footer { color: #46566a; font-size: .95rem; }
+nav { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; }
+a { color: #1453a1; text-underline-offset: .2em; overflow-wrap: anywhere; }
+a:hover { color: #09336c; }
+a:focus-visible { outline: 3px solid #8c4300; outline-offset: 4px; }
+h1, h2, h3 { line-height: 1.25; color: #162b46; }
+h1 { font-size: clamp(1.8rem, 5vw, 2.5rem); margin-top: 0; }
+h2 { font-size: 1.4rem; margin-top: 2.25rem; }
+h3 { font-size: 1.1rem; margin-top: 1.5rem; }
+li + li { margin-top: .5rem; }
+.meta { color: #46566a; }
+.notice { padding: 1rem; border-left: 4px solid #8c4300; background: #fff6e9; }
+.game { border: 1px solid #ccd6e2; border-radius: .6rem; padding: 1.25rem; }
+.game h2 { margin-top: 0; }
+@media (max-width: 420px) { header, main, footer { padding-inline: 1rem; } }
+@media print { :root { background: white; color: black; } header, main, footer { max-width: none; } nav { display: none; } a { color: inherit; } }
